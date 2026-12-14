@@ -24,18 +24,25 @@ Keep the folder. The extension stops working if you delete or move it.
 
 ## Use
 
-1. Log in to the student portal and open **Student Management > Faculty Evaluation**.
+**Start on the Faculty Evaluation page with the faculty table showing.** The helper reads the teachers from that table, so it cannot start without it.
+
+1. Log in to WITS and open **Student Management > Faculty Evaluation**.
 2. Choose your Academic Year and Term, click **SEARCH**, and set **Show entries** to **All**.
 3. Click **Evaluation helper** at the bottom right of the page.
-4. Choose an evaluation.
+4. Choose the professor you want to evaluate.
 5. Enter your ratings:
    - Click a number to give every question in that section the same rating.
    - Or type one rating per question, separated by commas, such as `5,4,4,3,5`.
    - **Same rating for all sections** copies one rating to every section.
-6. Write your comments and click **Fill evaluation**.
-7. Review your answers, then click **NEXT** and submit the evaluation yourself.
+6. Write all four comments. The form requires every one.
+7. Check that the right professor is selected, then click **Fill evaluation** to confirm.
+8. Wait for the "Filled in" message, click **OK**, and review your answers.
+9. **Click NEXT and then SAVE yourself.** The helper does not do this for you, and the evaluation does not go through until you do.
+10. Check that the professor's row in the table now shows a date under **Date and Time Submitted**.
 
 After you submit, the panel opens again for the next evaluation.
+
+**If WITS lags or gets stuck, always refresh the page** and start again from the faculty table. Refreshing clears anything you typed in the helper, so keep a copy of long comments.
 
 | Rating | Meaning |
 | --- | --- |
@@ -47,6 +54,7 @@ After you submit, the panel opens again for the next evaluation.
 
 ## Troubleshooting
 
+- **WITS is slow or the helper seems stuck:** refresh the page, wait for the faculty table to load, and try again.
 - **The button does not appear:** reload the Faculty Evaluation page and check that the extension is turned on.
 - **No pending evaluations found:** choose your Academic Year and Term, then click **SEARCH**.
 - **The helper stops with an error:** the form may differ from the one this extension supports. Close the evaluation window and fill it in by hand, or open an issue with the error message. Remove personal information from any screenshots.
