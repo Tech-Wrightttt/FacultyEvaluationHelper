@@ -63,6 +63,12 @@ After you submit, the panel opens again for the next evaluation.
 
 Download the ZIP again, replace the files in your folder, click the reload icon on the extension, and refresh the Faculty Evaluation page.
 
+## Disclaimer
+
+This project is for educational use only. It is provided "as is", without warranty of any kind. It is not affiliated with, endorsed by, or sponsored by CIT University.
+
+You are responsible for how you use it, for following your school's rules and policies, and for the accuracy and honesty of every evaluation you submit. To the extent permitted by law, the author is not liable for any loss, damage, or disciplinary action that results from using it.
+
 ---
 
 Made by Tech-Wrightttt
