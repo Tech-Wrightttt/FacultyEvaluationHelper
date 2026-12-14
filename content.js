@@ -102,6 +102,9 @@
       setValue.call(box, comment);
       box.dispatchEvent(new Event('input', { bubbles: true }));
       box.dispatchEvent(new Event('change', { bubbles: true }));
+      // The site saves a comment only when its box loses focus.
+      box.dispatchEvent(new FocusEvent('blur'));
+      box.dispatchEvent(new FocusEvent('focusout', { bubbles: true }));
       await sleep(100);
       if (getTextareas(getDialog())[i].value !== comment) throw new Error(`Comment ${i + 1} was not accepted.`);
     }
